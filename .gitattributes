@@ -1,21 +1,21 @@
-# Detect text files and normalize their line endings.
+﻿# Normalize text files across platforms.
 * text=auto
 
-# Keep source files and documentation consistent across platforms.
+# Use LF line endings for source and documentation.
 *.html text eol=lf
-*.css text eol=lf
-*.js text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
 *.json text eol=lf
-*.md text eol=lf
-*.txt text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
 
-# Treat common image and archive formats as binary files.
-*.gif binary
-*.ico binary
+# Keep images and archives binary.
+*.gif  binary
+*.ico  binary
 *.jpeg binary
-*.jpg binary
-*.pdf binary
-*.png binary
-*.svg binary
+*.jpg  binary
+*.pdf  binary
+*.png  binary
+*.svg  binary
 *.webp binary
-*.zip binary
+*.zip  binary
